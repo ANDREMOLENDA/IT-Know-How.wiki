@@ -1,7 +1,7 @@
 # Windows Administrative Management Tools mit ihren Abkürzungen
 
-# Auflistung installierter Managment Tools per PowerShell
- ` Get-ChildItem -Path C:\Windows\system32\* -Include *.msc | Sort-Object -Property Extension | Select-Object -Property Name | Format-Wide -Column 1_`
+### Auflistung installierter Managment Tools per PowerShell
+`Get-ChildItem -Path C:\Windows\system32\* -Include *.msc | Sort-Object -Property Extension | Select-Object -Property Name | Format-Wide -Column 1_`
 
 ***
 ### ..::: List of All MSC Files in Windows (Windows 11, Windows 10, Windows 8.1, Windows 7) :::...
