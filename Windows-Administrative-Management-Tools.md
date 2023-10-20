@@ -3,10 +3,10 @@
 # Auflistung installierter Managment Tools per PowerShell
  ` Get-ChildItem -Path C:\Windows\system32\* -Include *.msc | Sort-Object -Property Extension | Select-Object -Property Name | Format-Wide -Column 1_`
 
-...............................................................................................
-...::: List of All MSC Files in Windows (Windows 11, Windows 10, Windows 8.1, Windows 7) :::...
-...............................................................................................
-MSC File | Console Name | Details
+***
+## ...::: List of All MSC Files in Windows (Windows 11, Windows 10, Windows 8.1, Windows 7) :::...
+***
+
 * azman.msc | Authorization Manager | Manage Authorization Stores
 * certlm.msc | Certificates Local Computer | Loads the list of certificates of the local computer
 * certmgr.msc | Certificates User | Loads the list of certificates of the user
@@ -29,9 +29,10 @@ MSC File | Console Name | Details
 * wf.msc | Windows Firewall | Starts Windows Firewall with Advanced Security
 * wmimgmt.msc | WMI Management | Configure and Control the Windows Management Instrumentation Service
 
-
+***
 ...::: List of All MSC Files in Servers (Windows Server 2022, Windows Server 2019, Windows Server 2016) :::...
-..............................................................................................................
+***
+
 * adfs.msc | Active Directory Federation Services
 * AdRmsAdmin.msc | Active Directory Rights Management Services
 * adsiedit.msc | ADSI Edit
