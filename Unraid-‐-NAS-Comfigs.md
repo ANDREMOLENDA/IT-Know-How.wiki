@@ -1,18 +1,18 @@
 **Diese Page soll bei der Konfiguration und den Aufbau meines Unraid Nas helfen**
 
-#::Docker Settings::
+**::Docker Settings::**
 
-  ## 1. [DuckDns Config] (192.168.188.111) Keine Portangabe erforderlich
+  # 1. [DuckDns Config] (192.168.188.111) Keine Portangabe erforderlich
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/f85536ed-7d1a-4610-ae5f-f60a47f08be9)
 
   Account+Token ist im KeyPass hinterlegt
   
 
-  ## 2. [Nginx Proxy Manager] (192.168.188.111 Port:7818)
+  # 2. [Nginx Proxy Manager] (192.168.188.111 Port:7818)
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/c380df65-3d56-4448-a118-725438330916)
 
-  -> Domain a) <Nextcloud SubDomainName>+<DuckDNS.DomName>
+  ## Domain a) <Nextcloud SubDomainName>.<DuckDNS.DomName>
       Details:
         > IP Adresse + Port für Docker Instanz: 
             [https://192.168.188.111:9980]
