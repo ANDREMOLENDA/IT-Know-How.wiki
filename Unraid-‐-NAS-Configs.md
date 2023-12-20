@@ -15,7 +15,7 @@
   ## Domain a) [<Nextcloud-SubDomainName>.<DuckDNS.DomName>]
       Details:
         > IP Adresse + Port für Docker Instanz: 
-            [https://192.168.188.111:9980]
+            [https://192.168.188.111:4423]
         > Aktiviere Optionen: 
             'Cache Assetts'
             'Block Common Exployts'
