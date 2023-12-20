@@ -12,16 +12,20 @@
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/c380df65-3d56-4448-a118-725438330916)
 
-  Domain a) <Nextcloud SubDomainName>+<DuckDNS.DomName>
-    `Details:
-        > IP Adresse + Port für Docker Instanz: [https://192.168.188.111:9980]
-        > Aktiviere Optionen: 'Cache Assetts', 'Block Common Exployts', 'Web Socket Support'
-     `
-     `SSL Config: 
+  -> Domain a) <Nextcloud SubDomainName>+<DuckDNS.DomName>
+      Details:
+        > IP Adresse + Port für Docker Instanz: 
+            [https://192.168.188.111:9980]
+        > Aktiviere Optionen: 
+            'Cache Assetts'
+            'Block Common Exployts'
+            'Web Socket Support'
+     
+      SSL-Config: 
         > LetsEncrypt SSL Cert generieren
         > Aktiviere alle Optionen: 
-     `
-     `Advanced:
+     
+      Advanced:
         > Custom Config: 
               location /.well-known/carddav {return 301 $scheme://$host/remote.php/dav;}
               location /.well-known/caldav {return 301 $scheme://$host/remote.php/dav;}
@@ -34,5 +38,3 @@
               proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
               proxy_max_temp_file_size 16384m;
               client_max_body_size 0;
-       `
-
