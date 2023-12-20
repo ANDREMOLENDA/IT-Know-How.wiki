@@ -1,0 +1,1 @@
+{ } eingeklammerte Bereiche müssen angepasst werden
