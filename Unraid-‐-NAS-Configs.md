@@ -89,6 +89,87 @@
                      proxy_set_header Host $http_host;
                      proxy_read_timeout 36000s;
                  }
+  ## 3. [MariaDB Config] (192.168.188.111) Port: 3336
 
-`Referenzen: `
+![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/d663a193-f4b5-43b2-ba1f-b23640f7b06e)
+
+  ## 4. [NextCloud Config] (192.168.188.111) Port: 4423
+
+![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/1b147ecb-7bc7-482c-a647-c90e2e7bbb38)
+
+
+[Config.php] Settings:
+
+***
+<<-
+<?php
+$CONFIG = array (
+  'datadirectory' => '/data',
+  'trusted_domains' => 
+  array (
+    1 => '*Nextcloud-Subdomain.DuckDNSDomain',
+    2 => '192.168.188.111',
+    3 => 'Collabora-SubDomain.DuckDNSDomain',
+  ),
+  'trusted_proxies' => 
+  array (
+    4 => '192.168.188.2',
+    5 => '192.168.188.1',
+  ),
+  'default_language' => 'de',
+  'force_language' => 'de',
+  'default_locale' => 'de_DE',
+  'default_phone_region' => 'DE',
+  'force_locale' => 'de_DE',
+  'dbname' => 'dbNextCloud',
+  'dbhost' => '192.168.188.111:3336',
+  'dbport' => '',
+  'dbtableprefix' => 'oc_',
+  'mysql.utf8mb4' => true,
+  'dbuser' => 'unc',
+  'customclient_desktop' => 'https://nextcloud.com/install/#install-clients',
+  'customclient_android' => 'https://play.google.com/store/apps/details?id=com.nextcloud.client',
+  'customclient_ios' => 'https://itunes.apple.com/us/app/nextcloud/id1125420102?mt=8',
+  'customclient_ios_appid' => '1125420102',
+  'appstoreenabled' => true,
+  'appstoreurl' => 'https://apps.nextcloud.com/api/v1',
+  'instanceid' => 'ocebu0zvqnar',
+  'passwordsalt' => 'Reioidi6oSSdqDA9+/sb9pLgpXnR4j',
+  'secret' => 'PB0+o8cSuVATXI68j6CUG6Kk9P9ETaaSsaD5sgypy/QyxDxu',
+  'dbtype' => 'mysql',
+  'version' => '28.0.0.11',
+  'overwrite.cli.url' => 'https://192.168.188.111:4423',
+  'dbpassword' => '*MariaDB Passwort*',
+  'installed' => true,
+  'app_install_overwrite' => 
+  array (
+    0 => 'holiday_calendars',
+    1 => 'shifts',
+    2 => 'workflow_media_converter',
+    3 => 'ldap_contacts_backend',
+    4 => 'backup',
+    5 => 'drawio',
+    6 => 'files_external_gdrive',
+  ),
+  'memcache.local' => '\\OC\\Memcache\\APCu',
+  'filelocking.enabled' => true,
+  'memcache.locking' => '\\OC\\Memcache\\APCu',
+  'upgrade.disable-web' => true,
+  'mail_smtpmode' => 'smtp',
+  'mail_sendmailmode' => 'smtp',
+  'mail_smtphost' => 'smtp.gmail.com',
+  'mail_from_address' => 'Olga.und.andre',
+  'mail_domain' => 'gmail.com',
+  'mail_smtpport' => '587',
+  'mail_smtpauth' => 1,
+  'mail_smtpname' => 'olga.und.andre@gmail.com',
+  'mail_smtppassword' => 'bint ttjm hrqs aukn',
+  'maintenance' => false,
+);
+->>
+
+* PHP Ende
+
+**Referenzen:**
 `a) COLLABORA OFFICE ONLINE - https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/`
+`b) NEXTCLOUD CONFIG - https://docs.nextcloud.com/server/28/admin_manual/configuration_server/`
