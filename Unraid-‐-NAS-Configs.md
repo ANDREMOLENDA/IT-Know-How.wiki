@@ -169,11 +169,11 @@ $CONFIG = array (
 
   ## 5. [Collobora-Online Config] (192.168.188.111) Port: 9980
 
-![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/b93b37c2-9510-4dda-b118-9e397b6c1da5)
+![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/9a22c016-a8bf-422c-946c-b3eed722e2c2)
 
-# Link zum AdminCenter : *https://192.168.188.111:9980/browser/dist/admin/admin.html*
+_Link zum AdminCenter : *https://192.168.188.111:9980/browser/dist/admin/admin.html*_
 
-Siehe auch Punkt 2. [NGINX Proxy Server] Eintrag
+_Siehe auch Punkt 2. [NGINX Proxy Server] Eintrag_
 
 
 **Referenzen:**
