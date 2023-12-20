@@ -99,9 +99,8 @@
 
 
 [Config.php] Settings:
-
 ***
-<?php
+`<?php
 $CONFIG = array (
   'datadirectory' => '/data',
   'trusted_domains' => 
@@ -165,8 +164,8 @@ $CONFIG = array (
   'mail_smtppassword' => '~bint ttjm hrqs aukn~',
   'maintenance' => false,
 );
-
+`
 
 **Referenzen:**
-`a) COLLABORA OFFICE ONLINE - https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/`
-`b) NEXTCLOUD CONFIG - https://docs.nextcloud.com/server/28/admin_manual/configuration_server/`
+a) COLLABORA OFFICE ONLINE - *https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/*
+b) NEXTCLOUD CONFIG - *https://docs.nextcloud.com/server/28/admin_manual/configuration_server/*
