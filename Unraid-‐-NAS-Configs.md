@@ -38,3 +38,5 @@
               proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
               proxy_max_temp_file_size 16384m;
               client_max_body_size 0;
+
+  ## Domain b) <Collabora SubDomainName>.<DuckDNS.DomName>     // COLLABORA OFFICE ONLINE - https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/
