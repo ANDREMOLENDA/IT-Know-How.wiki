@@ -101,15 +101,14 @@
 [Config.php] Settings:
 
 ***
-<<-
 <?php
 $CONFIG = array (
   'datadirectory' => '/data',
   'trusted_domains' => 
   array (
-    1 => '*Nextcloud-Subdomain.DuckDNSDomain',
+    1 => '~Nextcloud-Subdomain~.~DuckDNSDomain~',
     2 => '192.168.188.111',
-    3 => 'Collabora-SubDomain.DuckDNSDomain',
+    3 => '~Collabora-SubDomain~.~DuckDNSDomain~',
   ),
   'trusted_proxies' => 
   array (
@@ -134,12 +133,12 @@ $CONFIG = array (
   'appstoreenabled' => true,
   'appstoreurl' => 'https://apps.nextcloud.com/api/v1',
   'instanceid' => 'ocebu0zvqnar',
-  'passwordsalt' => 'Reioidi6oSSdqDA9+/sb9pLgpXnR4j',
+  'passwordsalt' => '~Reioidi6oSSdqDA9+/sb9pLgpXnR4j~',
   'secret' => 'PB0+o8cSuVATXI68j6CUG6Kk9P9ETaaSsaD5sgypy/QyxDxu',
   'dbtype' => 'mysql',
   'version' => '28.0.0.11',
   'overwrite.cli.url' => 'https://192.168.188.111:4423',
-  'dbpassword' => '*MariaDB Passwort*',
+  'dbpassword' => '~MariaDB Passwort~',
   'installed' => true,
   'app_install_overwrite' => 
   array (
@@ -163,12 +162,10 @@ $CONFIG = array (
   'mail_smtpport' => '587',
   'mail_smtpauth' => 1,
   'mail_smtpname' => 'olga.und.andre@gmail.com',
-  'mail_smtppassword' => 'bint ttjm hrqs aukn',
+  'mail_smtppassword' => '~bint ttjm hrqs aukn~',
   'maintenance' => false,
 );
-->>
 
-* PHP Ende
 
 **Referenzen:**
 `a) COLLABORA OFFICE ONLINE - https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/`
