@@ -166,6 +166,17 @@ $CONFIG = array (
 );
 `
 
+
+  ## 5. [Collobora-Online Config] (192.168.188.111) Port: 9980
+
+![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/b93b37c2-9510-4dda-b118-9e397b6c1da5)
+
+# Link zum AdminCenter : *https://192.168.188.111:9980/browser/dist/admin/admin.html*
+
+Siehe auch Punkt 2. [NGINX Proxy Server] Eintrag
+
+
 **Referenzen:**
-a) COLLABORA OFFICE ONLINE - *https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/*
-b) NEXTCLOUD CONFIG - *https://docs.nextcloud.com/server/28/admin_manual/configuration_server/*
+***
+* COLLABORA OFFICE ONLINE - *https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/*
+* NEXTCLOUD CONFIG - *https://docs.nextcloud.com/server/28/admin_manual/configuration_server/*
