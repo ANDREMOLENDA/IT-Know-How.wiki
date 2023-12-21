@@ -1,13 +1,32 @@
 # Diese Page soll bei der Konfiguration und dem Aufbau meines Unraid NAS helfen
+***
 
-**::Docker Settings::**
+# **::Unraid Settings::**
+ Unraid Dokco Englisch : (https://legacy.wiki.unraid.net/Manual)
+
+# **::Unraid Terminal Commandos::**
+ 1. **`mc`** || (MidnightComander)
+ 1. **`sudu -s`** || (Alle Befehle als admin ausführen)
+ 1. **`dd if=/dev/sda of=/mnt/disk1/unraid.img`** || (Create a backup image of your usb and store it on disk1)y
+ 1. **`nano /boot/syslinux/syslinux.cfg-`** || (Look at the boot parameters in the config file)
+ 1. **`tail -f /var/log/syslog`** || (NAS SysLog File auslesen)
+ 1. **`diagnostics`** || (NAS Startet Diagnostigs Programm und legt Resultate unter: /boot/logs/* ab)
+ 1. **`/sbin/reboot`** || (NAS Startet neu)
+ 1. **`/sbin/poweroff`** || (NAS fährt herunter)
+ 1. **`/sbin/shutdown`** || (NAS schlatet sich aus) 
+ 1. **`/etc/rc.d/rc.php-fpm <command>`** || (PHP Aktionen | Available commands: start stop restart status) 
+ 1. **`/etc/rc.d/rc.nginx <command>`** || (NGINX Aktionen | Available commands: start stop restart status) 
+ 1. **`docker <command> <containername>`** || (Docker Aktionen | Available commands: start stop restart pause logs) 
+ 1. **`docker ps --format ‘{{.Names}}’`** || (Print all container names) 
+ 1. **`docker ps --format ‘{{.Image}}’`** || (Print all container images)
+
+# **::Docker Settings::**
 
   ## 1. [DuckDns Config] (192.168.188.111) Keine Portangabe erforderlich
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/f85536ed-7d1a-4610-ae5f-f60a47f08be9)
 
-  Account+Token ist im KeyPass hinterlegt
+  - Account+Token ist im KeyPass hinterlegt
   
-
   ## 2. [Nginx Proxy Manager] (192.168.188.111 Port:7818)
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/c380df65-3d56-4448-a118-725438330916)
