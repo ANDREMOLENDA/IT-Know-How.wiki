@@ -97,70 +97,71 @@
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/1b147ecb-7bc7-482c-a647-c90e2e7bbb38)
 
+### :: Config.php Settings ::
 
-[Config.php] Settings:
-<?php
-$CONFIG = array (
-  'datadirectory' => '/data',
-  'trusted_domains' => 
-  array (
-    1 => '%Nextcloud-Subdomain%.%DuckDNSDomain%',
-    2 => '192.168.188.111',
-    3 => '%Collabora-SubDomain%.%DuckDNSDomain%',
-  ),
-  'trusted_proxies' => 
-  array (
-    4 => '192.168.188.2',
-    5 => '192.168.188.1',
-  ),
-  'default_language' => 'de',
-  'force_language' => 'de',
-  'default_locale' => 'de_DE',
-  'default_phone_region' => 'DE',
-  'force_locale' => 'de_DE',
-  'dbname' => 'dbNextCloud',
-  'dbhost' => '192.168.188.111:3336',
-  'dbport' => '',
-  'dbtableprefix' => 'oc_',
-  'mysql.utf8mb4' => true,
-  'dbuser' => 'unc',
-  'customclient_desktop' => 'https://nextcloud.com/install/#install-clients',
-  'customclient_android' => 'https://play.google.com/store/apps/details?id=com.nextcloud.client',
-  'customclient_ios' => 'https://itunes.apple.com/us/app/nextcloud/id1125420102?mt=8',
-  'customclient_ios_appid' => '1125420102',
-  'appstoreenabled' => true,
-  'appstoreurl' => 'https://apps.nextcloud.com/api/v1',
-  'instanceid' => 'ocebu0zvqnar',
-  'passwordsalt' => '%Reioidi6oSSdqDA9+/sb9pLgpXnR4j%',
-  'secret' => 'PB0+o8cSuVATXI68j6CUG6Kk9P9ETaaSsaD5sgypy/QyxDxu',
-  'dbtype' => 'mysql',
-  'version' => '28.0.0.11',
-  'overwrite.cli.url' => 'https://192.168.188.111:4423',
-  'dbpassword' => '%MariaDB Passwort%',
-  'installed' => true,
-  'app_install_overwrite' => 
-  array (
-    0 => 'holiday_calendars',
-    1 => 'shifts',
-    2 => 'workflow_media_converter',
-    3 => 'ldap_contacts_backend',
-    4 => 'backup',
-  ),
-  'memcache.local' => '\\OC\\Memcache\\APCu',
-  'filelocking.enabled' => true,
-  'memcache.locking' => '\\OC\\Memcache\\APCu',
-  'upgrade.disable-web' => true,
-  'mail_smtpmode' => 'smtp',
-  'mail_sendmailmode' => 'smtp',
-  'mail_smtphost' => 'smtp.gmail.com',
-  'mail_from_address' => 'Olga.und.andre',
-  'mail_domain' => 'gmail.com',
-  'mail_smtpport' => '587',
-  'mail_smtpauth' => 1,
-  'mail_smtpname' => 'olga.und.andre@gmail.com',
-  'mail_smtppassword' => '~bint ttjm hrqs aukn~',
-  'maintenance' => false,
-);
+> <?php
+> $CONFIG = array (
+>   'datadirectory' => '/data',
+>   'trusted_domains' => 
+>   array (
+>     1 => '%Nextcloud-Subdomain%.%DuckDNSDomain%',
+>     2 => '192.168.188.111',
+>     3 => '%Collabora-SubDomain%.%DuckDNSDomain%',
+>   ),
+>   'trusted_proxies' => 
+>   array (
+>     4 => '192.168.188.2',
+>     5 => '192.168.188.1',
+>   ),
+>   'default_language' => 'de',
+>   'force_language' => 'de',
+>   'default_locale' => 'de_DE',
+>   'default_phone_region' => 'DE',
+>   'force_locale' => 'de_DE',
+>   'dbname' => 'dbNextCloud',
+>   'dbhost' => '192.168.188.111:3336',
+>   'dbport' => '',
+>   'dbtableprefix' => 'oc_',
+>   'mysql.utf8mb4' => true,
+>   'dbuser' => 'unc',
+>   'customclient_desktop' => 'https://nextcloud.com/install/#install-clients',
+>   'customclient_android' => 'https://play.google.com/store/apps/details?id=com.nextcloud.client',
+>   'customclient_ios' => 'https://itunes.apple.com/us/app/nextcloud/id1125420102?mt=8',
+>   'customclient_ios_appid' => '1125420102',
+>   'appstoreenabled' => true,
+>   'appstoreurl' => 'https://apps.nextcloud.com/api/v1',
+>   'instanceid' => 'ocebu0zvqnar',
+>   'passwordsalt' => '%Reioidi6oSSdqDA9+/sb9pLgpXnR4j%',
+>   'secret' => 'PB0+o8cSuVATXI68j6CUG6Kk9P9ETaaSsaD5sgypy/QyxDxu',
+>   'dbtype' => 'mysql',
+>   'version' => '28.0.0.11',
+>   'overwrite.cli.url' => 'https://192.168.188.111:4423',
+>   'dbpassword' => '%MariaDB Passwort%',
+>   'installed' => true,
+>   'app_install_overwrite' => 
+>   array (
+>     0 => 'holiday_calendars',
+>     1 => 'shifts',
+>     2 => 'workflow_media_converter',
+>     3 => 'ldap_contacts_backend',
+>     4 => 'backup',
+>   ),
+>   'memcache.local' => '\\OC\\Memcache\\APCu',
+>   'filelocking.enabled' => true,
+>   'memcache.locking' => '\\OC\\Memcache\\APCu',
+>   'upgrade.disable-web' => true,
+>   'mail_smtpmode' => 'smtp',
+>   'mail_sendmailmode' => 'smtp',
+>   'mail_smtphost' => 'smtp.gmail.com',
+>   'mail_from_address' => 'Olga.und.andre',
+>   'mail_domain' => 'gmail.com',
+>   'mail_smtpport' => '587',
+>   'mail_smtpauth' => 1,
+>   'mail_smtpname' => 'olga.und.andre@gmail.com',
+>   'mail_smtppassword' => '~bint ttjm hrqs aukn~',
+>   'maintenance' => false,
+> );
+
 
   ## 5. [Collobora-Online Config] (192.168.188.111) Port: 9980
 
@@ -170,25 +171,28 @@ _Link zum AdminCenter : *https://192.168.188.111:9980/browser/dist/admin/admin.h
 
 _Siehe auch Punkt 2. [NGINX Proxy Server] Eintrag_
 
-  ## &. [Pihole Config] (192.168.188.111) Port: 9980
 
-<Config aus .yml> 
-TCP DNS Port="53"
-UDP DNS Port="53"
-Required Port="67"
-HTTP port="80"
-HTTPS Port="443" 
-Host Pihole directory="/mnt/disk1/appdata/pihole/"; Target="/etc/pihole/" ; Default="/mnt/user/appdata/pihole/pihole/" Mode="rw" 
-Host dnsmasq directory="/mnt/cache/appdata/pihole/dns"; Target="/etc/dnsmasq.d/" Default="/mnt/user/appdata/pihole/dnsmasq.d/" Mode="rw" 
-PIHOLE_DNS_="1.1.1.1;8.8.8.8;8.8.4.4"
-Timezone="Europe/Berlin"
-WEBPASSWORD="%MEINWEBPASSWORD%"
-INTERFACE="br0"
-ServerIP="192.168.188.2"
-ServerIPv6=""
-IPv6="False"
-DNSMASQ_LISTENING="all"
-WEBUI BOXED LAYOUT="boxed"
+  ## 7. [Pihole Config] (192.168.188.111) Port: 9980
+
+   ### ::Config aus .yml::
+
+> TCP DNS Port="53"
+> UDP DNS Port="53"
+> Required Port="67"
+> HTTP port="80"
+> HTTPS Port="443" 
+> Host Pihole directory="/mnt/disk1/appdata/pihole/"; Target="/etc/pihole/" ; Default="/mnt/user/appdata/pihole/pihole/" Mode="rw" 
+> Host dnsmasq directory="/mnt/cache/appdata/pihole/dns"; Target="/etc/dnsmasq.d/" Default="/mnt/user/appdata/pihole/dnsmasq.d/" Mode="rw" 
+> PIHOLE_DNS_="1.1.1.1;8.8.8.8;8.8.4.4"
+> Timezone="Europe/Berlin"
+> WEBPASSWORD="%MEINWEBPASSWORD%"
+> INTERFACE="br0"
+> ServerIP="192.168.188.2"
+> ServerIPv6=""
+> IPv6="False"
+> DNSMASQ_LISTENING="all"
+> WEBUI BOXED LAYOUT="boxed"
+
  
 **Referenzen:**
 ***
