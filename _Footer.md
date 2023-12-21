@@ -1,1 +1,1 @@
-~ eingeklammerte Bereiche müssen angepasst werden
+% eingeklammerte Bereiche müssen angepasst werden
