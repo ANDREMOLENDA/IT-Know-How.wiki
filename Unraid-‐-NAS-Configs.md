@@ -1,4 +1,4 @@
-# Diese Page soll bei der Konfiguration und den Aufbau meines Unraid Nas helfen
+# Diese Page soll bei der Konfiguration und dem Aufbau meines Unraid NAS helfen
 
 **::Docker Settings::**
 
@@ -12,7 +12,7 @@
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/c380df65-3d56-4448-a118-725438330916)
 
-  ### Domain a) [<Nextcloud-SubDomainName>.<DuckDNS.DomName>]
+  ### Domain a) [Nextcloud-SubDomainName.DuckDNS.DomName]
       Details:
         > IP Adresse + Port für Docker Instanz: 
             [https://192.168.188.111:4423]
@@ -39,7 +39,7 @@
               proxy_max_temp_file_size 16384m;
               client_max_body_size 0;
 
-  ### Domain b) [<Collabora-SubDomainName>.<DuckDNS.DomName>]     
+  ### Domain b) [Collabora-SubDomainName.DuckDNS.DomName]      
       Details:
         > IP Adresse + Port für Docker Instanz: 
             [https://192.168.188.111:9980]
@@ -165,7 +165,6 @@ $CONFIG = array (
   'maintenance' => false,
 );
 `
-
 
   ## 5. [Collobora-Online Config] (192.168.188.111) Port: 9980
 
