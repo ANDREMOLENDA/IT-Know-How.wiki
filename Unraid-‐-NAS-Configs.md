@@ -12,7 +12,7 @@
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/c380df65-3d56-4448-a118-725438330916)
 
-  ### Domain a) [Nextcloud-SubDomainName.DuckDNS.DomName]
+  ### Domain a) --> %Nextcloud-SubDomainName%.%DuckDNS.DomName%
       Details:
         > IP Adresse + Port für Docker Instanz: 
             [https://192.168.188.111:4423]
@@ -39,7 +39,7 @@
               proxy_max_temp_file_size 16384m;
               client_max_body_size 0;
 
-  ### Domain b) [Collabora-SubDomainName.DuckDNS.DomName]      
+  ### Domain b) --> %Collabora-SubDomainName%.%DuckDNS.DomName%
       Details:
         > IP Adresse + Port für Docker Instanz: 
             [https://192.168.188.111:9980]
@@ -89,25 +89,24 @@
                      proxy_set_header Host $http_host;
                      proxy_read_timeout 36000s;
                  }
-  ## 3. [MariaDB Config] (192.168.188.111) Port: 3336
+  ## 3. [MariaDB Config] ( 192.168.188.111 Port: 3336 )
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/d663a193-f4b5-43b2-ba1f-b23640f7b06e)
 
-  ## 4. [NextCloud Config] (192.168.188.111) Port: 4423
+  ## 4. [NextCloud Config] ( 192.168.188.111 Port: 4423 )
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/1b147ecb-7bc7-482c-a647-c90e2e7bbb38)
 
 
 [Config.php] Settings:
-***
-`<?php
+<?php
 $CONFIG = array (
   'datadirectory' => '/data',
   'trusted_domains' => 
   array (
-    1 => '~Nextcloud-Subdomain~.~DuckDNSDomain~',
+    1 => '%Nextcloud-Subdomain%.%DuckDNSDomain%',
     2 => '192.168.188.111',
-    3 => '~Collabora-SubDomain~.~DuckDNSDomain~',
+    3 => '%Collabora-SubDomain%.%DuckDNSDomain%',
   ),
   'trusted_proxies' => 
   array (
@@ -132,12 +131,12 @@ $CONFIG = array (
   'appstoreenabled' => true,
   'appstoreurl' => 'https://apps.nextcloud.com/api/v1',
   'instanceid' => 'ocebu0zvqnar',
-  'passwordsalt' => '~Reioidi6oSSdqDA9+/sb9pLgpXnR4j~',
+  'passwordsalt' => '%Reioidi6oSSdqDA9+/sb9pLgpXnR4j%',
   'secret' => 'PB0+o8cSuVATXI68j6CUG6Kk9P9ETaaSsaD5sgypy/QyxDxu',
   'dbtype' => 'mysql',
   'version' => '28.0.0.11',
   'overwrite.cli.url' => 'https://192.168.188.111:4423',
-  'dbpassword' => '~MariaDB Passwort~',
+  'dbpassword' => '%MariaDB Passwort%',
   'installed' => true,
   'app_install_overwrite' => 
   array (
@@ -146,8 +145,6 @@ $CONFIG = array (
     2 => 'workflow_media_converter',
     3 => 'ldap_contacts_backend',
     4 => 'backup',
-    5 => 'drawio',
-    6 => 'files_external_gdrive',
   ),
   'memcache.local' => '\\OC\\Memcache\\APCu',
   'filelocking.enabled' => true,
@@ -164,7 +161,6 @@ $CONFIG = array (
   'mail_smtppassword' => '~bint ttjm hrqs aukn~',
   'maintenance' => false,
 );
-`
 
   ## 5. [Collobora-Online Config] (192.168.188.111) Port: 9980
 
@@ -174,7 +170,26 @@ _Link zum AdminCenter : *https://192.168.188.111:9980/browser/dist/admin/admin.h
 
 _Siehe auch Punkt 2. [NGINX Proxy Server] Eintrag_
 
+  ## &. [Pihole Config] (192.168.188.111) Port: 9980
 
+<Config aus .yml> 
+TCP DNS Port="53"
+UDP DNS Port="53"
+Required Port="67"
+HTTP port="80"
+HTTPS Port="443" 
+Host Pihole directory="/mnt/disk1/appdata/pihole/"; Target="/etc/pihole/" ; Default="/mnt/user/appdata/pihole/pihole/" Mode="rw" 
+Host dnsmasq directory="/mnt/cache/appdata/pihole/dns"; Target="/etc/dnsmasq.d/" Default="/mnt/user/appdata/pihole/dnsmasq.d/" Mode="rw" 
+PIHOLE_DNS_="1.1.1.1;8.8.8.8;8.8.4.4"
+Timezone="Europe/Berlin"
+WEBPASSWORD="%MEINWEBPASSWORD%"
+INTERFACE="br0"
+ServerIP="192.168.188.2"
+ServerIPv6=""
+IPv6="False"
+DNSMASQ_LISTENING="all"
+WEBUI BOXED LAYOUT="boxed"
+ 
 **Referenzen:**
 ***
 * COLLABORA OFFICE ONLINE - *https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/*
