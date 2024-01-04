@@ -182,7 +182,7 @@
 > );
 
 
-  ## 5. [Collobora-Online Config] (192.168.188.111) Port: 9980
+  ## 5. [collabora Config] (192.168.188.111) Port: 9980
 
 ![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/9a22c016-a8bf-422c-946c-b3eed722e2c2)
 
