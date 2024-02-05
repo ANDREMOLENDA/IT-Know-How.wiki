@@ -217,3 +217,10 @@ _Siehe auch Punkt 2. [NGINX Proxy Server] Eintrag_
 ***
 * COLLABORA OFFICE ONLINE - *https://goneuland.de/collabora-office-online-mit-docker-compose-und-traefik-installieren/*
 * NEXTCLOUD CONFIG - *https://docs.nextcloud.com/server/28/admin_manual/configuration_server/*
+
+
+**Docker Bash:**
+***
+docker exec -u 0 nextcloud bash
+oder
+docker exec -u 0 -it c598266f716a bash
