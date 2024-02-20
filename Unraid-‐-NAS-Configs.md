@@ -23,7 +23,8 @@
 # **::NextCloud Docker SMBClient Installieren:**
 
  1. **`docker exec --user 0 -it Nextcloud /bin/bash`** || SSH Zugriff auf Nextcloud Docker
- 2. **`apt-get update && apt-get install -y sudo procps smbclient libsmbclient-dev`** || Install des SMBClient in Nextcloud Docker
+ 2. **`apt-get update && apt-get install -y sudo procps smbclient libsmbclient-dev && pecl install smbclient && docker-php-ext-enable smbclient`** || Einfach Install des SMBClient in Nextcloud Docker
+ 3. **`apt-get update && apt-get install -y sudo procps smbclient libsmbclient-dev && pecl install smbclient && docker-php-ext-enable smbclient && rm -rf /var/lib/apt/lists/* ** || Install des SMBClient in Nextcloud Docker
 
 # **::Docker Settings::**
 
