@@ -27,6 +27,14 @@
 
 // REF: https://hub.docker.com/r/icebrian/nextcloud-docker-smb
 
+# **::NextCloud Docker FTP Client Installieren:**
+
+ 1. **`docker exec --user 0 -it Nextcloud /bin/bash`** || SSH Zugriff auf Nextcloud Docker
+ 2. **`docker-php-ext-install ftp && docker-php-ext-enable ftp && apache2ctl restart`** || Nextcloud FTPClient installieren
+
+// REF: https://github.com/nextcloud/docker/issues/2152
+
+
 # **::Docker Settings::**
 
   ## 1. [DuckDns Config] (192.168.188.111) Keine Portangabe erforderlich
