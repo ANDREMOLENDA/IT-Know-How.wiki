@@ -20,10 +20,10 @@
  1. **`docker ps --format ‘{{.Names}}’`** || (Print all container names) 
  1. **`docker ps --format ‘{{.Image}}’`** || (Print all container images)
 
-# **::NextCloud Docker SMBClient Installieren::**
+# **::NextCloud Docker SMBClient Installieren:**
 
- 1. **`docker exec --user 0 -it Nextcloud /bin/bash`** || (Print all container images)
- 2. **`apt-get update && apt-get install -y sudo procps smbclient libsmbclient-dev`** || Install des SMBClient in NextCloud Docker
+ 1. **`docker exec --user 0 -it Nextcloud /bin/bash`** || SSH Zugriff auf Nextcloud Docker
+ 2. **`apt-get update && apt-get install -y sudo procps smbclient libsmbclient-dev`** || Install des SMBClient in Nextcloud Docker
 
 # **::Docker Settings::**
 
