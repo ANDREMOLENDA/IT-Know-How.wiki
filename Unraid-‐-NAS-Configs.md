@@ -20,6 +20,11 @@
  1. **`docker ps --format ‘{{.Names}}’`** || (Print all container names) 
  1. **`docker ps --format ‘{{.Image}}’`** || (Print all container images)
 
+# **::NextCloud Docker SMBClient Installieren::**
+
+ 1. **`docker exec --user 0 -it Nextcloud /bin/bash`** || (Print all container images)
+ 2. **`apt-get update && apt-get install -y sudo procps smbclient libsmbclient-dev`** || Install des SMBClient in NextCloud Docker
+
 # **::Docker Settings::**
 
   ## 1. [DuckDns Config] (192.168.188.111) Keine Portangabe erforderlich
