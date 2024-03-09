@@ -13,5 +13,14 @@
 
 // REF: https://github.com/nextcloud/docker/issues/2152
 
+## ::Papperless NGX Docker Daten sichern::
+
+DATE='date +%d%m%Y'
+docker exec --tty paperless-ngx document_exporter -z ../export/paperless-ngx.backup.$DATE.zip --compare-checksums --delete weekly
+
+
+## ::INFO MELDUNG Im Unraid::
+/usr/local/emhttp/plugins/dynamix/scripts/notify -s "Test" -d "Dies ist ein Test."
+
 
 
