@@ -15,6 +15,15 @@ Einfach Install des SMBClient in Nextcloud Docker
 
 // REF: https://github.com/nextcloud/docker/issues/2152
 
+## ::FixDB Issues after Update::
+
+Nextcloud often needs manual interaction to fix database indexes. In those cases execute the following through the Unraid Terminal to fix them:
+ 1. **`docker exec --user 99 Nextcloud php occ db:add-missing-indices`**
+
+Sometimes this command is needed:
+
+ 1. **`docker exec --user 99 Nextcloud php occ db:convert-filecache-bigint --no-interaction`**
+
 ## ::Papperless NGX Docker Daten sichern::
 
 DATE='date +%d%m%Y'
