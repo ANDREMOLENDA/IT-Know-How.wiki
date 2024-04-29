@@ -14,5 +14,7 @@ Wenn der Client aber ein Ticket hat, dann sind all diese Punkte erledigt und es 
 
 [KDC Eventlog](https://www.msxfaq.de/windows/kerberos/kerberos_rc4_abschaltung.htm#audit__kdc_eventlog)
 Der zweite Ort ist das Eventlog, welches Sie auf dem DC, genauer dem KDC, erst noch aktivieren müssen. Ich nutze dazu gerne die "Default Domain Controller"-Policy, damit alle Server auch abgedeckt sind.
+![image](https://github.com/ANDREMOLENDA/IT-Know-How/assets/61452775/d2d9865c-8ae2-4dcd-a34f-0aedecc414c6)
+
 
 https://www.msxfaq.de/windows/kerberos/kerberos_rc4_abschaltung.htm
