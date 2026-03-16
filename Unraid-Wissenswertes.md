@@ -1,40 +1,26 @@
 # 🛡️ Unraid Hier ist die Faustregel für alles, was unbedingt auf den Cache (SSD/NVMe) gehört, um dein System flüssig zu halten:
 
-Dieser Guide beschreibt, wie du bestehende Daten (Docker-Configs, VM-Disks, System-Images) sicher vom langsamen HDD-Array auf einen schnellen SSD-Cache-Pool verschiebst.
+# Unraid: Cache-Optimierung (Appdata, System, Domains)
 
----
+Um die Performance zu maximieren und das Hochfahren der HDDs (Spin-up) zu minimieren, sollten diese drei Shares komplett auf dem Cache liegen.
 
-## 1. Vorbereitung (Dienste stoppen)
-Damit der Mover Dateien verschieben kann, dürfen diese nicht in Benutzung sein.
-* **Docker:** `Settings` -> `Docker` -> `Enable Docker` auf **No** -> `Apply`.
-* **VMs:** `Settings` -> `VM Manager` -> `Enable VMs` auf **No** -> `Apply`.
+## 1. Schritt: Dienste deaktivieren
+* **Docker:** `Settings` > `Docker` > `Enable Docker: No` > `Apply`
+* **VMs:** `Settings` > `VM Manager` > `Enable VMs: No` > `Apply`
 
----
+## 2. Schritt: Share-Konfiguration (Verschieben erzwingen)
+Stelle für `appdata`, `system` und `domains` folgendes ein:
 
-## 2. Share-Einstellungen anpassen
-Stelle für die relevanten Shares die Speicherstrategie so ein, dass der Cache das primäre Ziel ist.
+* **Primary storage:** `cache` (Dein SSD-Pool)
+* **Secondary storage:** `Array`
+* **Mover action:** `Array -> Cache` (oder `Secondary -> Primary`)
 
-### Einstellungen für `appdata`, `system` und `domains`:
-| Einstellung | Wert |
-| :--- | :--- |
-| **Primary storage** | `cache` (oder dein Pool-Name) |
-| **Secondary storage** | `Array` |
-| **Mover action** | **Secondary -> Primary** |
+## 3. Schritt: Mover starten
+* Gehe zu `Main` > `Mover` > `Move now`.
+* Warten, bis der Prozess beendet ist.
 
-*Hinweis: Diese Einstellung bewirkt, dass der Mover alle bereits auf dem Array vorhandenen Daten dieser Shares zurück auf den Cache schiebt.*
+## 4. Schritt: Dauerhafte Einstellung (Wichtig!)
+Sobald alles auf dem Cache liegt, kannst du die Einstellung so lassen, damit neue Daten direkt auf dem Cache landen. Der Mover wird dann zukünftig versuchen, diese Shares immer auf dem Cache zu halten.
 
----
-
-## 3. Den Verschiebeprozess (Mover) starten
-1.  Gehe zum Tab **Main**.
-2.  Klicke im Bereich "Array Operation" auf die Schaltfläche **Move**.
-3.  Warte, bis der Vorgang abgeschlossen ist (die Schaltfläche ist währenddessen ausgegraut).
-
----
-
-## 4. Erfolgskontrolle (Dynamix File Manager)
-Um sicherzustellen, dass keine Reste auf dem Array verblieben sind:
-1.  Klicke oben rechts auf das **Ordner-Symbol** (File Manager).
-2.  Navigiere zu `/mnt/user/`.
-3.  Klicke beim jeweiligen Share (z.B. `appdata`) auf das **Auge-Symbol** (Compute Share Size).
-4.  **Ziel
+## 5. Schritt: Dienste wieder aktivieren
+* Docker & VMs in den Settings wieder auf **Yes** stellen.
