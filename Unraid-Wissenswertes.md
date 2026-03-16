@@ -12,3 +12,10 @@
 | `domains` | Das sind die virtuellen Festplatten deiner VMs (Windows, Linux etc.). Eine VM von einer HDD zu starten, fühlt sich an wie Computer-Steinzeit. | Cache
 
 ---
+
+Warum gerade diese drei?
+Performance: SSDs haben fast keine Zugriffszeiten. Datenbanken (wie in Plex oder MariaDB) machen tausende kleine Schreib-/Lesevorgänge pro Sekunde. Eine HDD schafft das schlicht nicht flüssig.
+
+Lautstärke & Strom: Wenn appdata auf dem Array liegt, gehen deine Festplatten nie in den Standby (Spin-down), weil ständig irgendein Docker-Container im Hintergrund loggt oder prüft. Das frisst Strom und nervt durch ständiges Rattern.
+
+Verschleiß: HDDs mögen keine permanenten kleinen Schreibzugriffe. SSDs stecken das locker weg.
