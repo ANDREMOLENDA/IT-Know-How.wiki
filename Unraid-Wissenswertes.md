@@ -1,21 +1,40 @@
 # 🛡️ Unraid Hier ist die Faustregel für alles, was unbedingt auf den Cache (SSD/NVMe) gehört, um dein System flüssig zu halten:
 
----
-
-## 1. Was gehöhrt Wohin?
-*Prüfung, ob die Hardware (Festplatten [Pool (Cache) = SSD ] Array = HDD)
-
-| Share| Warum? | Einstellung (Primary Storage)
-| :--- | :--- |:--- |
-| `appdata` | Hier liegen die Datenbanken und Konfigurationen deiner Docker. Wenn die auf dem Array liegen, ist dein Plex-Menü träge oder deine Nextcloud langsam.` | Cache |
-| `system` | Enthält das docker.img und die Libvirt-Daten (für VMs). Wenn das auf dem Array liegt, bremst es das gesamte System aus. | Cache
-| `domains` | Das sind die virtuellen Festplatten deiner VMs (Windows, Linux etc.). Eine VM von einer HDD zu starten, fühlt sich an wie Computer-Steinzeit. | Cache
+Dieser Guide beschreibt, wie du bestehende Daten (Docker-Configs, VM-Disks, System-Images) sicher vom langsamen HDD-Array auf einen schnellen SSD-Cache-Pool verschiebst.
 
 ---
 
-Warum gerade diese drei?
-Performance: SSDs haben fast keine Zugriffszeiten. Datenbanken (wie in Plex oder MariaDB) machen tausende kleine Schreib-/Lesevorgänge pro Sekunde. Eine HDD schafft das schlicht nicht flüssig.
+## 1. Vorbereitung (Dienste stoppen)
+Damit der Mover Dateien verschieben kann, dürfen diese nicht in Benutzung sein.
+* **Docker:** `Settings` -> `Docker` -> `Enable Docker` auf **No** -> `Apply`.
+* **VMs:** `Settings` -> `VM Manager` -> `Enable VMs` auf **No** -> `Apply`.
 
-Lautstärke & Strom: Wenn appdata auf dem Array liegt, gehen deine Festplatten nie in den Standby (Spin-down), weil ständig irgendein Docker-Container im Hintergrund loggt oder prüft. Das frisst Strom und nervt durch ständiges Rattern.
+---
 
-Verschleiß: HDDs mögen keine permanenten kleinen Schreibzugriffe. SSDs stecken das locker weg.
+## 2. Share-Einstellungen anpassen
+Stelle für die relevanten Shares die Speicherstrategie so ein, dass der Cache das primäre Ziel ist.
+
+### Einstellungen für `appdata`, `system` und `domains`:
+| Einstellung | Wert |
+| :--- | :--- |
+| **Primary storage** | `cache` (oder dein Pool-Name) |
+| **Secondary storage** | `Array` |
+| **Mover action** | **Secondary -> Primary** |
+
+*Hinweis: Diese Einstellung bewirkt, dass der Mover alle bereits auf dem Array vorhandenen Daten dieser Shares zurück auf den Cache schiebt.*
+
+---
+
+## 3. Den Verschiebeprozess (Mover) starten
+1.  Gehe zum Tab **Main**.
+2.  Klicke im Bereich "Array Operation" auf die Schaltfläche **Move**.
+3.  Warte, bis der Vorgang abgeschlossen ist (die Schaltfläche ist währenddessen ausgegraut).
+
+---
+
+## 4. Erfolgskontrolle (Dynamix File Manager)
+Um sicherzustellen, dass keine Reste auf dem Array verblieben sind:
+1.  Klicke oben rechts auf das **Ordner-Symbol** (File Manager).
+2.  Navigiere zu `/mnt/user/`.
+3.  Klicke beim jeweiligen Share (z.B. `appdata`) auf das **Auge-Symbol** (Compute Share Size).
+4.  **Ziel
